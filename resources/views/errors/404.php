@@ -1,0 +1,1 @@
+<section class="section-pad"><div class="container error-state"><span class="error-code">404</span><h1><?= e(__('errors.not_found_title')) ?></h1><p><?= e(__('errors.not_found_body')) ?></p><a class="button button-dark" href="<?= e(url('/')) ?>"><?= e(__('errors.back_home')) ?></a></div></section>
